@@ -1,0 +1,116 @@
+{
+    "filters": {
+        "season": "2025"
+    },
+    "resultSet": {
+        "count": 9,
+        "first": "2026-02-20",
+        "last": "2026-02-22",
+        "played": 9
+    },
+    "competition": {
+        "id": 2015,
+        "name": "Ligue 1",
+        "code": "FL1",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/FL1.png"
+    },
+    "matches": [
+        {
+            "id": 542612,
+            "utcDate": "2026-02-20T19:45:00Z",
+            "status": "FINISHED",
+            "matchday": 23,
+            "homeTeam": {
+                "id": 512,
+                "name": "Stade Brestois 29",
+                "shortName": "Brest",
+                "crest": "https://crests.football-data.org/512.png"
+            },
+            "awayTeam": {
+                "id": 516,
+                "name": "Olympique de Marseille",
+                "shortName": "Marseille",
+                "crest": "https://crests.football-data.org/516.png"
+            },
+            "score": {
+                "fullTime": {
+                    "home": 2,
+                    "away": 0
+                }
+            }
+        },
+        {
+            "id": 542610,
+            "utcDate": "2026-02-21T16:00:00Z",
+            "status": "FINISHED",
+            "matchday": 23,
+            "homeTeam": {
+                "id": 546,
+                "name": "Racing Club de Lens",
+                "shortName": "RC Lens",
+                "crest": "https://crests.football-data.org/546.png"
+            },
+            "awayTeam": {
+                "id": 548,
+                "name": "AS Monaco FC",
+                "shortName": "Monaco",
+                "crest": "https://crests.football-data.org/548.png"
+            },
+            "score": {
+                "fullTime": {
+                    "home": 2,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "id": 542606,
+            "utcDate": "2026-02-21T18:00:00Z",
+            "status": "FINISHED",
+            "matchday": 23,
+            "homeTeam": {
+                "id": 511,
+                "name": "Toulouse FC",
+                "shortName": "Toulouse",
+                "crest": "https://crests.football-data.org/511.png"
+            },
+            "awayTeam": {
+                "id": 1045,
+                "name": "Paris FC",
+                "shortName": "Paris FC",
+                "crest": "https://crests.football-data.org/1045.png"
+            },
+            "score": {
+                "fullTime": {
+                    "home": 1,
+                    "away": 1
+                }
+            }
+        },
+        {
+            "id": 542608,
+            "utcDate": "2026-02-21T20:05:00Z",
+            "status": "FINISHED",
+            "matchday": 23,
+            "homeTeam": {
+                "id": 524,
+                "name": "Paris Saint-Germain FC",
+                "shortName": "PSG",
+                "crest": "https://crests.football-data.org/524.png"
+            },
+            "awayTeam": {
+                "id": 545,
+                "name": "FC Metz",
+                "shortName": "FC Metz",
+                "crest": "https://crests.football-data.org/545.png"
+            },
+            "score": {
+                "fullTime": {
+                    "home": 3,
+                    "away": 0
+                }
+            }
+        }
+    ]
+}

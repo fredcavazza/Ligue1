@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard FootX MVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- 1. HEADER COMPÉTITION -->
+        <header class="dashboard-header surface-1">
+            <div class="header-logo">
+                <img id="comp-logo" src="" alt="Ligue 1 Logo" class="hidden">
+            </div>
+            <div class="header-info">
+                <h1 id="comp-name" class="text-primary">Chargement...</h1>
+                <p id="comp-season" class="text-muted">Saison courante : ...</p>
+            </div>
+        </header>
+
+        <!-- 2. KPIs GLOBAUX -->
+        <section class="kpi-grid">
+            <div class="kpi-card surface-1">
+                <p class="text-secondary text-sm">Équipes</p>
+                <div id="kpi-teams" class="kpi-value text-primary">--</div>
+            </div>
+            <div class="kpi-card surface-1">
+                <p class="text-secondary text-sm">Matchs Joués</p>
+                <div id="kpi-matches" class="kpi-value text-primary">--</div>
+            </div>
+            <div class="kpi-card surface-1">
+                <p class="text-secondary text-sm">Total Buts</p>
+                <div id="kpi-goals" class="kpi-value text-primary">--</div>
+            </div>
+            <div class="kpi-card surface-1">
+                <p class="text-secondary text-sm">Moy. Buts/Match</p>
+                <div id="kpi-avg" class="kpi-value text-primary">--</div>
+            </div>
+            <div class="kpi-card surface-1">
+                <p class="text-secondary text-sm">Journée</p>
+                <div id="kpi-matchday" class="kpi-value accent-primary">--</div>
+            </div>
+        </section>
+
+        <!-- MAIN LAYOUT -->
+        <div class="main-grid">
+            <!-- 3. CLASSEMENT GÉNÉRAL -->
+            <section class="standings-section surface-2">
+                <h2 class="section-title text-primary">Classement Général</h2>
+                <div class="table-container">
+                    <table class="standings-table">
+                        <thead>
+                            <tr class="text-muted">
+                                <th>#</th>
+                                <th class="text-left">Équipe</th>
+                                <th>Pts</th>
+                                <th>J</th>
+                                <th>V</th>
+                                <th>N</th>
+                                <th>D</th>
+                                <th>BP</th>
+                                <th>BC</th>
+                                <th>Diff</th>
+                            </tr>
+                        </thead>
+                        <tbody id="standings-body">
+                            <!-- Injections JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 4. VISUALISATIONS (Top 5) -->
+            <section class="chart-section surface-1">
+                <h2 class="section-title text-primary">Top 5 (Points)</h2>
+                <div class="chart-container" id="chart-container">
+                    <!-- Injections JS -->
+                </div>
+            </section>
+        </div>
+
+        <!-- 5. FOOTER -->
+        <footer class="dashboard-footer">
+            <p class="text-muted text-sm">Données issues de l'API football-data.org v4</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
